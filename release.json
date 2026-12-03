@@ -1,13 +1,13 @@
 {
-  "version": "1.5.22",
+  "version": "1.5.24",
   "platforms": {
     "linux-x64": {
-      "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.22-6202842676068352/linux-x64/cli_linux_x64.tar.gz",
-      "hash": "sha512-+8WOnEN2Zu+a0PlbwCD39fbNKYWx7jjpA71PktYOdeXWAMpcYi/ytLv8LPOWXZNTZGinET3a5KhqLm6q0oDtVQ=="
+      "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.24-6142427317272576/linux-x64/cli_linux_x64.tar.gz",
+      "hash": "sha512-7N10oQ2Z/SFN19sjz73JVsIz5pIlxBMaCyiQLWU3/dzQ6ppG3lrjIoq0BtGh8BNQg3TQGL+tmFXkMmw0yayEIg=="
     },
     "linux-arm": {
-      "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.22-6202842676068352/linux-arm/cli_linux_arm64.tar.gz",
-      "hash": "sha512-/FtigbzO7+8H1Qc+Pu/hTgzKpybzwN1zuMJSK1iLT7azxRrfMkbgorEyJgZ47FvKGSMAM15e67wuc1JKHizyzw=="
+      "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.24-6142427317272576/linux-arm/cli_linux_arm64.tar.gz",
+      "hash": "sha512-FkVbQ9VErEfAF4qb0t4Xr1eRzsV4Qmey1PBDl3r39/1bir/yrfPIbMPG7p4y3MGRbj97OoQFVEFEpB95jPMqBg=="
     }
   }
 }
